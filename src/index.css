@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #0F172A;
+  background-color: #F8FAFC;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #F8FAFC;
+}
+
+::selection {
+  background-color: #E0F2FE;
+  color: #0F172A;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Concept block highlight class */
+.concept-block {
+  background: #0F172A;
+  color: #E2E8F0;
+  border-left: 4px solid #0EA5E9;
+  border-radius: 0.75rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.concept-block strong {
+  color: #ffffff;
+}
+
+.highlight-term {
+  background-color: #E0F2FE;
+  color: #0369A1;
+  padding: 0 0.25rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
+/* Print-friendly styles */
+@media print {
+  .no-print { display: none !important; }
+  body { background: white !important; }
+  .concept-block {
+    background: #f1f5f9 !important;
+    color: #0f172a !important;
+    border-left-color: #0EA5E9 !important;
+  }
+  .print-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+}
